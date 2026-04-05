@@ -1,0 +1,8 @@
+services:
+  github-repo-insight-mcp:
+    build: .
+    container_name: github-repo-insight-mcp
+    stdin_open: true
+    tty: true
+    environment:
+      - PYTHONUNBUFFERED=1
